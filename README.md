@@ -9,7 +9,7 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 ---
 ## 👨‍💻 About Me
 
-- 📊 8+ Years of overall experience
+- 👨‍💼 8+ Years of overall experience
 - 📊 5+ Years of experience in Data Analytics
 - 💼 Data & Operations Analyst
 - 📍 Skilled in SQL Server, Power BI, Excel, DAX & Python
