@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm Vinodh
 
-<!--
-**Vinodh-Port/Vinodh-Port** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data & Operations Analyst
 
-Here are some ideas to get you started:
+📊 Passionate about building end-to-end Data Analytics solutions using **Power BI, SQL Server, Python, Excel, and DAX**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming raw data into meaningful dashboards that help businesses make better decisions.
+
+---
+
+## 🛠 Tech Stack
+
+- Power BI
+- SQL Server
+- Excel
+- DAX
+- Power Query
+- Python
+- Pandas
+- Git
+
+  ## 🚀 Featured Dashboards
+
+### 🏥 Healthcare Diabetes Analytics
+
+[![Healthcare Dashboard](https://raw.githubusercontent.com/Vinodh-Port/Healthcare-Diabetes-Analytics/main/Healthcare_Dashboard.png)](https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics)
