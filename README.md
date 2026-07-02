@@ -64,7 +64,7 @@ Developed and designed an end-to-end interactive **Power BI dashboard** for cric
 Built and designed an end-to-end interactive **Power BI dashboard** for healthcare analytics solution using **SQL Server**, and **Power BI** to analyze diabetes-related hospital and population data through interactive dashboards.
 
 <a href="https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics">
-    <img src="https://raw.githubusercontent.com/Vinodh-Port/Healthcare-Diabetes-Analytics/main/Healthcare_Dashboard.png" width="700">
+    <img src="https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics/blob/2d71446f0c7f9c7889ad373f60224a747d932450/Healthcare_Dashboard.png" width="700">
 </a>
 
 
