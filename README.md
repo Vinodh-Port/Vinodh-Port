@@ -34,7 +34,7 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 Built and designed an end-to-end interactive **Power BI dashboard** analytics solution using **SQL Server** and **Power BI** to analyze restaurant sales, customer behavior, menu performance, and revenue trends.
 
 <a href="https://github.com/Vinodh-Port/Restaurant_Data_Analysis">
-    <img src="https://raw.githubusercontent.com/Vinodh-Port/Restaurant_Data_Analysis/main/Restaurant_Dashboard.png" width="700">
+    <img src="https://raw.githubusercontent.com/Vinodh-Port/Restaurant_Data_Analysis/main/Restaurant_Dashboard.png" width="600">
 </a>
 
 ---
@@ -44,7 +44,7 @@ Built and designed an end-to-end interactive **Power BI dashboard** analytics so
 Built and designed an end-to-end interactive **Power BI dashboard** to analyze preventive healthcare data, user registrations, nutrition preferences, and health insights for better decision-making.
 
 <a href="https://github.com/Vinodh-Port/PreventiveHealthCare-Analytics">
-    <img src="https://raw.githubusercontent.com/Vinodh-Port/PreventiveHealthCare-Analytics/main/PreventiveHealthcare_Dashboard.png" width="700">
+    <img src="https://raw.githubusercontent.com/Vinodh-Port/PreventiveHealthCare-Analytics/main/PreventiveHealthcare_Dashboard.png" width="600">
 </a>
 
 ---
@@ -54,7 +54,7 @@ Built and designed an end-to-end interactive **Power BI dashboard** to analyze p
 Developed and designed an end-to-end interactive **Power BI dashboard** for cricket analytics using **SQL Server** and **Power BI** to evaluate player performance, match statistics, batting trends, and bowling insights.
 
 <a href="https://github.com/Vinodh-Port/Cricket-Tournament-Analytics">
-    <img src="https://raw.githubusercontent.com/Vinodh-Port/Cricket-Tournament-Analytics/main/Cricket_Dashboard.png" width="700">
+    <img src="https://raw.githubusercontent.com/Vinodh-Port/Cricket-Tournament-Analytics/main/Cricket_Dashboard.png" width="600">
 </a>
 
 ---
@@ -64,7 +64,7 @@ Developed and designed an end-to-end interactive **Power BI dashboard** for cric
 Built and designed an end-to-end interactive **Power BI dashboard** for healthcare analytics solution using **SQL Server**, and **Power BI** to analyze diabetes-related hospital and population data through interactive dashboards.
 
 <a href="https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics">
-    <img src="https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics/blob/2d71446f0c7f9c7889ad373f60224a747d932450/Healthcare_Dashboard.png" width="700">
+    <img src="https://github.com/Vinodh-Port/Healthcare-Diabetes-Analytics/blob/2d71446f0c7f9c7889ad373f60224a747d932450/Healthcare_Dashboard.png" width="600">
 </a>
 
 
