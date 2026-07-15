@@ -34,11 +34,13 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 An interactive, multi-page Power BI dashboard designed to analyze sales performance, optimize logistics operations, and evaluate customer-seller segmentations. This project showcases end-to-end data analytics—transforming raw transaction data into actionable business insights using star-schema modeling, advanced DAX, and SQL logic.
 
 
-<a href="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics">
-    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Sales%20%26%20Revenue.png" width="200">
-    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Operations%20%26%20Logistics.png" width="200">
-    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Customer%20Value%20%26%20Segments.png" width="200">
-</a>
+<p align="center">
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Sales%20%26%20Revenue.png" width="240">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Operations%20%26%20Logistics.png" width="240">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Customer%20Value%20%26%20Segments.png" width="240">
+</p>
 
 ---
 
