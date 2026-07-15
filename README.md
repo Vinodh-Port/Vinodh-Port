@@ -9,7 +9,7 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 ---
 ## 👨‍💻 About Me
 
-- 👨‍💼 8+ Years of overall experience
+- 👨‍💼 8+ Years of overall experience 
 - 📊 5+ Years of experience in Data Analytics
 - 💼 Data & Operations Analyst
 - 📍 Skilled in SQL Server, Power BI, Excel, DAX & Python
@@ -28,6 +28,18 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
  ## 🚀 Featured Dashboards
+
+### 🛒 O-List E-Commerce Analytics 
+
+An interactive, multi-page Power BI dashboard designed to analyze sales performance, optimize logistics operations, and evaluate customer-seller segmentations. This project showcases end-to-end data analytics—transforming raw transaction data into actionable business insights using star-schema modeling, advanced DAX, and SQL logic.
+
+<a href="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics">
+    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Sales%20%26%20Revenue.png" width="100">
+    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Operations%20%26%20Logistics.png" width="100">
+    <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Customer%20Value%20%26%20Segments.png" width="100">
+</a>
+
+---
 
 ### 🍽 Restaurant Data Analysis
 
