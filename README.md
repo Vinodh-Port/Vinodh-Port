@@ -35,11 +35,11 @@ An interactive, multi-page Power BI dashboard designed to analyze business intel
 
 
 <p align="left">
-  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Executive%20Overview.png" width="240">
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Executive%20Overview.png" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Customer%20%26%20Product%20Intelligence.png" width="240">
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Customer%20%26%20Product%20Intelligence.png" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Operational%20%26%20Regional%20Performance.png" width="240">
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Operational%20%26%20Regional%20Performance.png" width="260">
 </p>
 
 ---
@@ -50,11 +50,11 @@ An interactive, multi-page Power BI dashboard designed to analyze sales performa
 
 
 <p align="left">
-  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Sales%20%26%20Revenue.png" width="240">
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Sales%20%26%20Revenue.png" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Operations%20%26%20Logistics.png" width="240">
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Operations%20%26%20Logistics.png" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Customer%20Value%20%26%20Segments.png" width="240">
+  <img src="https://github.com/Vinodh-Port/O-List-E-Commerce-Analytics/blob/d8aadedc72629418eff8099d39ff67f062cfefc2/Dashboard/Customer%20Value%20%26%20Segments.png" width="260">
 </p>
 
 ---
