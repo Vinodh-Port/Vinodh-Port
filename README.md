@@ -29,6 +29,21 @@ I enjoy transforming raw data into meaningful dashboards that help businesses ma
 
  ## 🚀 Featured Dashboards
 
+### 🏬 Nova-Retail Analytics 
+
+An interactive, multi-page Power BI dashboard designed to analyze business intelligence project automating an enterprise retail chain's operational data pipeline. This repository demonstrates how raw retail transactional records are ingested via an ETL process, modeled in a relational database ecosystem, and transformed into an interactive multi-page management dashboard using advanced DAX metrics.
+
+
+<p align="left">
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Executive%20Overview.png" width="240">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Customer%20%26%20Product%20Intelligence.png" width="240">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Vinodh-Port/Nova-Retail-Data-Analytics/blob/fa17a3ca9b733fc21fb9c2743d7a82aa7f0eeb8b/Dashboard/Operational%20%26%20Regional%20Performance.png" width="240">
+</p>
+
+---
+
 ### 🛒 O-List E-Commerce Analytics 
 
 An interactive, multi-page Power BI dashboard designed to analyze sales performance, optimize logistics operations, and evaluate customer-seller segmentations. This project showcases end-to-end data analytics—transforming raw transaction data into actionable business insights using star-schema modeling, advanced DAX, and SQL logic.
